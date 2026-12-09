@@ -3,7 +3,7 @@
 version       = "2.0.0"
 author        = "FOSSifier Contributors"
 description   = "Android debloat tool - Generate portable debloat scripts"
-license       = "MIT"
+license       = "0BSD"
 srcDir        = "src"
 bin           = @["craft_fossifier"]
 

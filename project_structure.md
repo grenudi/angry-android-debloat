@@ -7,7 +7,7 @@ craft_fossifier/
 │
 ├── README.md                      # Main documentation
 ├── PROJECT_STRUCTURE.md          # This file
-├── LICENSE                       # MIT License
+├── LICENSE                       # 0BSD
 ├── craft_fossifier.nimble        # Nimble package definition
 │
 ├── src/                          # Source code
