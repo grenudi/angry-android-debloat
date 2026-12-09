@@ -331,9 +331,9 @@ Your contribution helps others with the same device!
 - **Discussions**: https://github.com/username/craft-fossifier/discussions
 - **Matrix/Discord**: [Link to community chat]
 
-## License
+## Licence
 
-MIT License - See LICENSE file.
+[0BSD](LICENSE).
 
 Use at your own risk. The authors are not responsible for bricked devices.
 

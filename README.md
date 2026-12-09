@@ -185,9 +185,9 @@ We welcome device profiles! If you use `--debuginteractive`, please share your d
 3. Attach the entire device folder as ZIP
 4. Describe your experience
 
-## License
+## Licence
 
-MIT License - See LICENSE file for details
+[0BSD](LICENSE).
 
 ## Disclaimer
 
